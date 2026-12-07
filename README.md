@@ -1,4 +1,4 @@
-# Wanderlust – Airbnb Clone
+# Airbnb Clone
 
 A full-stack accommodation booking web application inspired by Airbnb. Wanderlust allows guests to explore stays, view property details, book accommodations and share reviews. Hosts can create and manage their property listings.
 
