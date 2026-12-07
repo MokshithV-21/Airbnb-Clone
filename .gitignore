@@ -25,3 +25,8 @@ Thumbs.db
 backend/test-cloudinary-auth.js
 backend/test-cloudinary.js
 backend/test-local-upload.js
+
+# Windows system files
+desktop.ini
+**/desktop.ini
+Thumbs.db
