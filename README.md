@@ -162,7 +162,6 @@ Contributions and suggestions are welcome. You can fork this repository, create 
 ## Acknowledgements
 
 - Inspired by Airbnb
-- OpenStreetMap
 - Overpass API
 - Cloudinary
 
