@@ -1,0 +1,2 @@
+import {Router} from 'express';import * as c from '../controllers/bookings.js';import {authenticate,requireHost} from '../middleware.js';import catchAsync from '../utils/catchAsync.js';
+const router=Router();router.post('/',authenticate,catchAsync(c.create));router.get('/mine',authenticate,catchAsync(c.mine));router.get('/host',authenticate,requireHost,catchAsync(c.hostBookings));router.patch('/:id/cancel',authenticate,catchAsync(c.cancel));export default router;

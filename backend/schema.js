@@ -1,0 +1,4 @@
+import Joi from 'joi';
+export const listingSchema = Joi.object({title:Joi.string().min(4).required(),description:Joi.string().min(10).required(),location:Joi.string().required(),country:Joi.string().allow(''),price:Joi.number().min(1).required(),category:Joi.string().allow(''),image:Joi.object({url:Joi.string().uri().allow(''),filename:Joi.string().allow('')}).optional(),geometry:Joi.object({lat:Joi.number(),lng:Joi.number()}).optional()});
+export const reviewSchema = Joi.object({comment:Joi.string().min(3).max(1000).required(),rating:Joi.number().integer().min(1).max(5).required(),listingId:Joi.string().required()});
+export const bookingSchema = Joi.object({listingId:Joi.string().required(),checkIn:Joi.date().required(),checkOut:Joi.date().greater(Joi.ref('checkIn')).required(),guests:Joi.number().integer().min(1).max(20).required()});
