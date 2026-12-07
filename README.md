@@ -30,6 +30,24 @@ A full-stack accommodation booking web application inspired by Airbnb. Wanderlus
 - Cloudinary image storage
 - OpenStreetMap integration for maps and nearby places
 
+## Application Screenshots
+
+### 1. Home Page
+Explore available stays, browse categories and discover accommodation options.
+
+![Wanderlust Home Page](docs/screenshots/home.png)
+
+### 2. Listing Details
+View property information, images, prices, reviews and booking options.
+
+![Listing Details](docs/screenshots/listing-details.png)
+
+### 3. Host Dashboard
+Hosts can manage their accommodation listings, edit property details and create new stays.
+
+![Host Dashboard](docs/screenshots/host-dashboard.png)
+
+
 ## Technologies Used
 
 **Frontend**
